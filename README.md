@@ -62,7 +62,19 @@ Future Enhancements
 - Improved SoC and SoH estimation
 - Data logging and graphical analysis
 
+## Simulation Link
+
+Try the project simulation here:
+
+[Open Wokwi Simulation](https://wokwi.com/projects/483554936108283905)
+
+## GitHub Repository
+
+[View Source Code](https://github.com/swetha-ece/Smart-Battery-Management-System)
+
 Author
 
 Swetha
 Electronics and Communication Engineering
+
+
